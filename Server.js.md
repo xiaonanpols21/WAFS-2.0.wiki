@@ -75,3 +75,5 @@ async function readFile(filePath) {
     });
 }
 ```
+Deze code is er voor dat de pade naar de data goed worden gelezen. En dat je er vervolgends ook iets mee kunt in de rest van de code. 
+
