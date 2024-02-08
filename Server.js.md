@@ -82,7 +82,27 @@ Daarna wordt de data gesorteerd met de sort methode. Door a,b wordt de id vergel
     }
     });
 ```
-Hier maak ik een nieuwe array en dan gaat hij van de vorige changeid variable een for each doen en kijkt hij naar Title van elk item of hij het woord korea, japan of chinese tegen komt. toLowercase is er voor om alle titles naar kleine letters te veranderen voor beter zoeken omdat korea anders is dan Korea. Als hij korea heeft gezien in de title, pusht hij dat item in de nieuwe array met een nieuw item toe: Country met een nieuwe string. Dat doet hij dus voor al de 3 landen. En als hij niet een object ziet met 1 van die 3 landen dan pusht hij evengoed die item in de nieuwe array. 
+Hier maak ik een nieuwe array en dan gaat hij van de vorige changeid variable een for each doen en kijkt hij naar Title van elk item of hij het woord korea, japan of chinese tegenkomt. toLowercase is er voor om alle titles naar kleine letters te veranderen voor beter zoeken, omdat korea anders is dan Korea. Als hij korea heeft gezien in de title, pusht hij dat item in de nieuwe array met een nieuw item toe: Country met een nieuwe string. Dat doet hij dus voor al de 3 landen. En als hij niet een object ziet met 1 van die 3 landen dan pusht hij evengoed die item in de nieuwe array. 
+```js
+    // Xiao's top 3
+    const top3 = []
+    addCountry.forEach(item => {
+        if (item.Title.includes("Chinese Broccoli With Soy Paste")) {
+            top3.push({
+            ...item,
+            });
+        } else if (item.Title.includes("Korean Fried Chicken")) {
+            top3.push({
+                ...item,
+            });
+        } else if (item.Title.includes("Good Luck Beef and Korean Rice Cake Soup (Tteokguk)")) {
+            top3.push({
+                ...item,
+            });
+        }
+    })
+```
+Vanuit de vorige uitleg doet deze code precies hetzelfde, maar dan moet hij alleen opnieuw het item pushen naar een nieuwe array en verder niets. 
 ```js
 // Zie prompts: https://chemical-bunny-323.notion.site/Chat-GPT-Documentatie-d93ea570990b4754bec559e9bfcc2217#c241f811bf5f46e5850dbfca926e628a
 const fs = require('fs');
