@@ -56,7 +56,11 @@ Er wordt en lege array aangemaakt: onlyfooddata. Dan met Object.keys en foreach 
 }
 
 ```
+De id’s van elk item is in een string. Ik wil die als nummer hebben zodat ik de data kan sorteren op nummer van klein naar groot. Want als ik dat niet doe wordt de data getoond op land. 
 
+Er wordt door de onlyfooddata gemapt. Alle elementen worden gekopieerd in een nieuw object met …item en wordt de id verandert naar een nummer door parseint.
+
+Daarna wordt de data gesorteerd met de sort methode. Door a,b wordt de id vergeleken van 2 objecten. JS weet dat de b na de a komt dus hij weet dan dat ik het moet doen van klein naar groot. Want alfabet leest je van links naar rechts en tellen ook dus dan weet hij 1,2. 
 
 ```js
 async function readFile(filePath) {
