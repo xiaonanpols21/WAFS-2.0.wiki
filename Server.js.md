@@ -1,1 +1,61 @@
-test
+Door de workshop van docent over EJS ben ik mijn project gaan maken met EJS.
+
+```js
+// Fetch data Chat GPT
+// Zie prompts: https://chemical-bunny-323.notion.site/Chat-GPT-Documentatie-d93ea570990b4754bec559e9bfcc2217#c241f811bf5f46e5850dbfca926e628a
+const fs = require('fs');
+const path = require('path');
+
+async function fetchData() {
+  try {
+    const koreaData = await readFile('./public/data/korea.json');
+    const chinaData = await readFile('./public/data/china.json');
+    const japanData = await readFile('./public/data/japan.json');
+
+    // Combine the data from all JSON files into a single array or object
+    const combinedData = {
+        korea: JSON.parse(koreaData),
+        china: JSON.parse(chinaData),
+        japan: JSON.parse(japanData)
+    };
+
+    // Get only the food from combinedData
+    // Zie prompts: https://chemical-bunny-323.notion.site/Chat-GPT-Documentatie-d93ea570990b4754bec559e9bfcc2217#a43f8e45789046b3bb341ba1de471d12
+    const onlyFoodData = [];
+    Object.keys(combinedData).forEach(item => {
+      const itemData = combinedData[item];
+      const itemDataArray = itemData.d;
+
+      onlyFoodData.push(...itemDataArray);
+    });
+
+    // Convert id from string to number
+    // Zie prompts: https://chemical-bunny-323.notion.site/Chat-GPT-Documentatie-d93ea570990b4754bec559e9bfcc2217#a43f8e45789046b3bb341ba1de471d12
+    const changeId = onlyFoodData.map(item => {
+      return {
+        ...item,
+        id: parseInt(item.id, 10) // Parse id to number
+      };
+    }).sort((a, b) => a.id - b.id); // Sort, Zie prompts: https://chemical-bunny-323.notion.site/Chat-GPT-Documentatie-d93ea570990b4754bec559e9bfcc2217#29c2ce5ffaf14cf3bad06a80e652691d
+
+    console.log(changeId);
+    return changeId; // Return the array with parsed ids
+
+    } catch (error) {
+      throw error;
+    }
+}
+
+async function readFile(filePath) {
+    return new Promise((resolve, reject) => {
+        fs.readFile(filePath, 'utf8', (err, data) => {
+            if (err) {
+                reject(err);
+            } else {
+                resolve(data);
+            }
+        });
+    });
+}
+
+```
