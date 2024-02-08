@@ -57,6 +57,31 @@ De id’s van elk item is in een string. Ik wil die als nummer hebben, zodat ik 
 Er wordt door de onlyfooddata gemapt. Alle elementen worden gekopieerd in een nieuw object met …item en wordt de id verandert naar een nummer door parseint.
 
 Daarna wordt de data gesorteerd met de sort methode. Door a,b wordt de id vergeleken van 2 objecten. JS weet dat de b na de a komt dus hij weet dan dat ik het moet doen van klein naar groot. Want alfabet leest je van links naar rechts en tellen ook dus dan weet hij 1,2. 
+```js
+// Add Country
+    // Zie prompts: https://chemical-bunny-323.notion.site/Chat-GPT-Documentatie-d93ea570990b4754bec559e9bfcc2217#a0daa7e8785b49b0a24cafc58861c960
+    const addCountry = [];
+    changeId.forEach(item => {
+    if (item.Title.toLowerCase().includes("korea")) {
+        addCountry.push({
+        ...item,
+        Country: "Korea"
+        });
+    } else if (item.Title.toLowerCase().includes("japan")) {
+        addCountry.push({
+        ...item,
+        Country: "Japan"
+        });
+    } else if (item.Title.toLowerCase().includes("chinese")) {
+        addCountry.push({
+        ...item,
+        Country: "China"
+        });
+    } else {
+        addCountry.push(item);
+    }
+    });
+```
 
 ```js
 // Zie prompts: https://chemical-bunny-323.notion.site/Chat-GPT-Documentatie-d93ea570990b4754bec559e9bfcc2217#c241f811bf5f46e5850dbfca926e628a
