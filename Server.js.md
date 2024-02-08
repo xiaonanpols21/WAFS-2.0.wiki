@@ -32,7 +32,10 @@ Vervolgens wordt er een nieuwe variable aangemaakt: combineddata. Van elk land w
 
       onlyFoodData.push(...itemDataArray);
     });
+```
 
+
+```js
     // Convert id from string to number
     // Zie prompts: https://chemical-bunny-323.notion.site/Chat-GPT-Documentatie-d93ea570990b4754bec559e9bfcc2217#a43f8e45789046b3bb341ba1de471d12
     const changeId = onlyFoodData.map(item => {
