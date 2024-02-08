@@ -18,7 +18,9 @@ async function fetchData() {
         china: JSON.parse(chinaData),
         japan: JSON.parse(japanData)
     };
+```
 
+```js
     // Get only the food from combinedData
     // Zie prompts: https://chemical-bunny-323.notion.site/Chat-GPT-Documentatie-d93ea570990b4754bec559e9bfcc2217#a43f8e45789046b3bb341ba1de471d12
     const onlyFoodData = [];
@@ -57,5 +59,4 @@ async function readFile(filePath) {
         });
     });
 }
-
 ```
