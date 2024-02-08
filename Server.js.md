@@ -33,7 +33,9 @@ Vervolgens wordt er een nieuwe variable aangemaakt: combineddata. Van elk land w
       onlyFoodData.push(...itemDataArray);
     });
 ```
+Van de combined JSON file wil ik nu alleen het stukje data hebben die ik wil. Want in de originele dataset is er een object genaamd d met de data die ik wil hebben. Zo zijn er ook andere objecten in de dataset met onnodige info. Dus ik wil het overzichtelijker maken.
 
+Er wordt en lege array aangemaakt: onlyfooddata. Dan met Object.keys en foreach wordt door de data heen gelopen. Voor elke item (land) wordt de goede data opgehaald en toegevoegd aan de itemdata. In de nieuwe variable itemdataarray wordt er gezocht in de itemdata naar de d object. Als laatste wordt alle data die in de d objecten staan in onlyfooddata gepusht met de spread operator … en de push methode. 
 
 ```js
     // Convert id from string to number
