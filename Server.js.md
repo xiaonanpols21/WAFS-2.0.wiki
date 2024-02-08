@@ -2,10 +2,6 @@ Door de workshop van docent over EJS ben ik mijn project gaan maken met EJS.
 
 ```js
 // Fetch data Chat GPT
-// Zie prompts: https://chemical-bunny-323.notion.site/Chat-GPT-Documentatie-d93ea570990b4754bec559e9bfcc2217#c241f811bf5f46e5850dbfca926e628a
-const fs = require('fs');
-const path = require('path');
-
 async function fetchData() {
   try {
     const koreaData = await readFile('./public/data/korea.json');
@@ -63,6 +59,10 @@ Er wordt door de onlyfooddata gemapt. Alle elementen worden gekopieerd in een ni
 Daarna wordt de data gesorteerd met de sort methode. Door a,b wordt de id vergeleken van 2 objecten. JS weet dat de b na de a komt dus hij weet dan dat ik het moet doen van klein naar groot. Want alfabet leest je van links naar rechts en tellen ook dus dan weet hij 1,2. 
 
 ```js
+// Zie prompts: https://chemical-bunny-323.notion.site/Chat-GPT-Documentatie-d93ea570990b4754bec559e9bfcc2217#c241f811bf5f46e5850dbfca926e628a
+const fs = require('fs');
+const path = require('path');
+
 async function readFile(filePath) {
     return new Promise((resolve, reject) => {
         fs.readFile(filePath, 'utf8', (err, data) => {
