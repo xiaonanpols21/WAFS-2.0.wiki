@@ -19,8 +19,8 @@ async function fetchData() {
         japan: JSON.parse(japanData)
     };
 ```
-
-test
+In de functie fetchdata worden de JSON files gelezen. 
+Vervolgens wordt er een nieuwe variable aangemaakt: combineddata. Van elk land wordt weergegeven met zijn data. Het bevat een JS object dat is geparset van een JSON data file. JSON.parse() is er om JSON formatted tekst te vertalen naar en JS object. 
 
 ```js
     // Get only the food from combinedData
