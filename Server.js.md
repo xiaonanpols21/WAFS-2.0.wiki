@@ -15,8 +15,8 @@ async function fetchData() {
         japan: JSON.parse(japanData)
     };
 ```
-In de functie fetchdata worden de JSON files gelezen. 
-Vervolgens wordt er een nieuwe variable aangemaakt: combineddata. Van elk land wordt weergegeven met zijn data. Het bevat een JS object dat is geparset van een JSON data file. JSON.parse() is er om JSON formatted tekst te vertalen naar en JS object. 
+In de functie fetchdata worden de JSON-files gelezen. 
+Vervolgens wordt er een nieuwe variable aangemaakt: combineddata. Van elk land wordt weergegeven met zijn data. Het bevat een JS-object dat is geparset van een JSON-data file. JSON.parse() is er om JSON formatted tekst te vertalen naar en JS-object. 
 
 ```js
     // Get only the food from combinedData
@@ -29,7 +29,7 @@ Vervolgens wordt er een nieuwe variable aangemaakt: combineddata. Van elk land w
       onlyFoodData.push(...itemDataArray);
     });
 ```
-Van de combined JSON file wil ik nu alleen het stukje data hebben die ik wil. Want in de originele dataset is er een object genaamd d met de data die ik wil hebben. Zo zijn er ook andere objecten in de dataset met onnodige info. Dus ik wil het overzichtelijker maken.
+Van de combined JSON-file wil ik nu alleen het stukje data hebben die ik wil. Want in de originele dataset is er een object genaamd d met de data die ik wil hebben. Zo zijn er ook andere objecten in de dataset met onnodige info. Dus ik wil het overzichtelijker maken.
 
 Er wordt en lege array aangemaakt: onlyfooddata. Dan met Object.keys en foreach wordt door de data heen gelopen. Voor elke item (land) wordt de goede data opgehaald en toegevoegd aan de itemdata. In de nieuwe variable itemdataarray wordt er gezocht in de itemdata naar de d object. Als laatste wordt alle data die in de d objecten staan in onlyfooddata gepusht met de spread operator … en de push methode. 
 
@@ -52,7 +52,7 @@ Er wordt en lege array aangemaakt: onlyfooddata. Dan met Object.keys en foreach 
 }
 
 ```
-De id’s van elk item is in een string. Ik wil die als nummer hebben zodat ik de data kan sorteren op nummer van klein naar groot. Want als ik dat niet doe wordt de data getoond op land. 
+De id’s van elk item is in een string. Ik wil die als nummer hebben, zodat ik de data kan sorteren op nummer van klein naar groot. Want als ik dat niet doe, wordt de data getoond op land. 
 
 Er wordt door de onlyfooddata gemapt. Alle elementen worden gekopieerd in een nieuw object met …item en wordt de id verandert naar een nummer door parseint.
 
@@ -75,5 +75,5 @@ async function readFile(filePath) {
     });
 }
 ```
-Deze code is er voor dat de pade naar de data goed worden gelezen. En dat je er vervolgends ook iets mee kunt in de rest van de code. 
+Deze code is er voor dat de paden naar de data goed worden gelezen. En dat je er vervolgens ook iets mee kunt in de rest van de code. 
 
