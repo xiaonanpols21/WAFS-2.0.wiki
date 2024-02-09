@@ -135,6 +135,6 @@ app.get('/gerechten', async function(req, res) {
 ```
 Deze code is ervoor om te kijken naar parameter op landen. Dan wordt de data gefilterd op landen. 
 
-const { country } = req.query, hier wordt de waarde van de queryparameter country gerequest. In de feiltereddata variable wordt de data opgeslagen van de bepaalde landen. Let wordt hier gebruikt dus zo kan de data van Korea, Japan of China in die variable worden gestopt. 
+const { country } = req.query, hier wordt de waarde van de queryparameter country gerequest. In de feiltereddata variable wordt de data opgeslagen van de bepaalde landen. Let wordt hier gebruikt, dus zo kan de data van Korea, Japan of China in die variable worden gestopt. 
 
 Met de if wordt er gekeken of er een specifiek land is opgegeven. Als dat zo is, wordt de data opgehaald van de addcountry variable. In de filtereddata wordt gefiltert op de juiste Country. Als er geen specifiek land is aangegeven, dan wordt de hele data meegegeven. 
