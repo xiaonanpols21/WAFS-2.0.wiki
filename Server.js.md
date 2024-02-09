@@ -105,3 +105,36 @@ async function readFile(filePath) {
 ```
 Deze code is er voor dat de paden naar de data goed worden gelezen. En dat je er vervolgens ook iets mee kunt in de rest van de code. 
 
+```js
+// Filteren op Country met URL
+// Zie prompts: https://chemical-bunny-323.notion.site/Chat-GPT-Documentatie-d93ea570990b4754bec559e9bfcc2217#b44bf72ac5ed4c23bbce69e9ec82b7e5
+app.get('/gerechten', async function(req, res) {
+    try {
+        const { country } = req.query; // Extract the country query parameter
+        let filteredData;
+
+        // Fetch and filter data based on the selected country if the country query parameter exists
+        if (country) {
+            const { addCountry } = await fetchData();
+            filteredData = addCountry.filter(item => item.Country === country);
+        } else {
+            // If no country is selected, fetch all data
+            const { addCountry } = await fetchData(); // Corrected destructuring
+            filteredData = addCountry;
+        }
+
+        // Render the page with the filtered or normal data
+        res.render('pages/food', {
+            addCountry: filteredData
+        });
+    } catch (error) {
+        console.error(error);
+        res.status(500).send('Error fetching data');
+    }
+});
+```
+Deze code is ervoor om te kijken naar parameter op landen. Dan wordt de data gefilterd op landen. 
+
+const { country } = req.query, hier wordt de waarde van de queryparameter country gerequest. In de feiltereddata variable wordt de data opgeslagen van de bepaalde landen. Let wordt hier gebruikt dus zo kan de data van Korea, Japan of China in die variable worden gestopt. 
+
+Met de if wordt er gekeken of er een specifiek land is opgegeven. Als dat zo is, wordt de data opgehaald van de addcountry variable. In de filtereddata wordt gefiltert op de juiste Country. Als er geen specifiek land is aangegeven, dan wordt de hele data meegegeven. 
