@@ -58,29 +58,21 @@ Er wordt door de onlyfooddata gemapt. Alle elementen worden gekopieerd in een ni
 
 Daarna wordt de data gesorteerd met de sort methode. Door a,b wordt de id vergeleken van 2 objecten. JS weet dat de b na de a komt dus hij weet dan dat ik het moet doen van klein naar groot. Want alfabet leest je van links naar rechts en tellen ook dus dan weet hij 1,2. 
 ```js
-// Add Country
-    // Zie prompts: https://chemical-bunny-323.notion.site/Chat-GPT-Documentatie-d93ea570990b4754bec559e9bfcc2217#a0daa7e8785b49b0a24cafc58861c960
-    const addCountry = [];
-    changeId.forEach(item => {
-    if (item.Title.toLowerCase().includes("korea")) {
-        addCountry.push({
-        ...item,
-        Country: "Korea"
+// Add Country information
+        const addCountry = changeId.map(item => {
+            let country;
+            if (item.Title.toLowerCase().includes("korea")) {
+                country = "Korea";
+            } else if (item.Title.toLowerCase().includes("japan")) {
+                country = "Japan";
+            } else if (item.Title.toLowerCase().includes("chinese")) {
+                country = "China";
+            }
+            return {
+                ...item,
+                Country: country
+            };
         });
-    } else if (item.Title.toLowerCase().includes("japan")) {
-        addCountry.push({
-        ...item,
-        Country: "Japan"
-        });
-    } else if (item.Title.toLowerCase().includes("chinese")) {
-        addCountry.push({
-        ...item,
-        Country: "China"
-        });
-    } else {
-        addCountry.push(item);
-    }
-    });
 ```
 Hier maak ik een nieuwe array en dan gaat hij van de vorige changeid variable een for each doen en kijkt hij naar Title van elk item of hij het woord korea, japan of chinese tegenkomt. toLowercase is er voor om alle titles naar kleine letters te veranderen voor beter zoeken, omdat korea anders is dan Korea. Als hij korea heeft gezien in de title, pusht hij dat item in de nieuwe array met een nieuw item toe: Country met een nieuwe string. Dat doet hij dus voor al de 3 landen. En als hij niet een object ziet met 1 van die 3 landen dan pusht hij evengoed die item in de nieuwe array. 
 ```js
