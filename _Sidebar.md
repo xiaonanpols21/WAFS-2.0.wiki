@@ -1,2 +1,4 @@
-## Uitleg code
+## Inhoudsopgave
 * [Server.js](https://github.com/xiaonanpols21/WAFS-2.0/wiki/Server.js)
+* [Single.css]()
+* [Deployment]()
