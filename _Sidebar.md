@@ -8,3 +8,7 @@
 
 ## Deployment
 * [Deployment](https://github.com/xiaonanpols21/WAFS-2.0/wiki/Deployment)
+
+## Bronnen
+* [Bronnen](https://github.com/xiaonanpols21/WAFS-2.0/wiki/Bronnen)
+
