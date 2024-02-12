@@ -3,7 +3,7 @@
 ## Server.js
 * [Server.js](https://github.com/xiaonanpols21/WAFS-2.0/wiki/Server.js)
 
-## Single.js
+## Single.CSS
 * [Single.css](https://github.com/xiaonanpols21/WAFS-2.0/wiki/Single.css)
 
 ## Deployment
