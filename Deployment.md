@@ -31,3 +31,6 @@ Toen had ik app verandert naar express want ik had helemaal geen app variable en
 
 Als je kan zien met volgende screen shot, heb ik veel geprobeerd om dit zelf op te lossen.
 ![Vercel commits](https://github.com/xiaonanpols21/WAFS-2.0/blob/main/public/wiki-img/vercel-commits.png)
+
+Ik kreeg als tip van een klasgenoot om te deployen op Render. Hij liet mij zien dat hij ook op Render deployt dus ik ben dat gaan gebruiken. Deployen was simpelweg de form in vullen, dus nu is mijn site live op render: [Xiao Foods](https://xiao-foods.onrender.com/)
+
