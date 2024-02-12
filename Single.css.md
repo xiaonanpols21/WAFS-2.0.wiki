@@ -1,6 +1,6 @@
 ## Flex
 
-![Flex witdth](wiki-img/flex-width.png)
+![Flex witdth](https://github.com/xiaonanpols21/WAFS-2.0/blob/main/public/wiki-img/flex-width.png)
 
 ```css
 .section-single section a {
